@@ -34,6 +34,7 @@ mettere il file nella cartella sbagliata, e si sente al primo play.
 | 5 | Come nelle foto? | 1:27 | 5 - Viaggiare oggi | /audio/5/ |
 | 6 | Posso lavorare da casa? | 1:25 | 6 - Lavoro e tempo libero | /audio/6/ |
 | 7 | Il messaggio sul gruppo di condominio | 1:41 | 7 - Amici, vicini e gruppi WhatsApp | /audio/7/ |
+| 8 | Una bolletta da dividere | 1:28 | 8 - Soldi di tutti i giorni | /audio/8/ |
 
 ## Aggiungere la traccia dell'unita N
 
